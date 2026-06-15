@@ -1,0 +1,19 @@
+# Findings
+
+## Finding 1 — Games ending on timeouts take the longest to finish
+Based on aq1_grouped_bar.png, games decided by running out of time require the highest median number of turns. Draws that end by timeout reach a median of 137 turns, much higher than games ending by resignation or checkmate. This suggests that games with no decisive tactical breakthrough often continue for a long time until one player loses on the clock rather than on the board.
+
+## Finding 2 — Taranga's rating remains relatively stable over time
+Based on aq2_taranga.png, the player's rating fluctuates between approximately 1220 and 1305. Although there are short-term ups and downs, the expanding average remains close to 1280 throughout the series. The highest recorded rating is 1305. This indicates that the player maintains a consistent skill level despite normal variation from game to game.
+
+## Finding 3 — Global temperatures have increased dramatically in recent decades
+Based on aq3_temperature_timeseries.png, global temperature anomalies show a clear long-term upward trend. The 10-year rolling average steadily increases after the 1970s and reaches its highest level in recent years. The hottest year in the dataset is 2024 with an anomaly of approximately 1.285°C. This provides strong evidence of ongoing global warming.
+
+## Finding 4 — Most Netflix movies are feature-length productions
+Based on aq4_movie_duration_hist.png, movie durations are concentrated around 80–120 minutes. The distribution peaks near 100 minutes, while very short and very long movies are relatively rare. This indicates that Netflix's movie catalog largely follows the traditional feature-film format.
+
+## Finding 5 — Netflix content is dominated by the United States and has expanded rapidly since 2013
+Based on aq4_top10_countries.png, the United States contributes far more titles than any other country, with India ranking a distant second. Additionally, aq4_stacked_bar.png shows that the number of releases increased significantly between 2013 and 2018 before declining slightly after 2019. Movies consistently outnumber TV shows, although TV shows account for a growing share of content over time.
+
+## Finding 6 — Warming occurs across all months, not only specific seasons
+Based on aq5_temperature_heatmap.png, every month becomes progressively warmer from the 1950s to the 2020s. Earlier decades show values near zero, while the 2020s display the highest anomalies across all months. The pattern is consistent throughout the calendar year, suggesting that modern warming is a broad global phenomenon rather than a seasonal effect.
